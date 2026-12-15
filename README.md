@@ -66,16 +66,10 @@ All data used are open:
 - **Battery Degradation Datasets** (Mendeley Data), OCV curves and capacity by state of health ([doi:10.17632/v8k6bsr6tf.1](https://doi.org/10.17632/v8k6bsr6tf.1))
 - **NASA PCoE Li-ion Battery Aging Datasets**, cycling and impedance data
 
-## Repository contents
-
-```
-paper/2622003.pdf   Full competition paper, including COMAP's required AI use report
-figures/            Selected figures from the paper
-```
 
 ## Team Members
 
-Team #2622003: XIAO Kewen, Wu Jiachang, [teammate]
+Team #2622003: XIAO Kewen, WU Jiachang, DUAN Yuxin
 
 ## Rights
 
