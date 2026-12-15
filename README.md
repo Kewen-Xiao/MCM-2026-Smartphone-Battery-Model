@@ -75,7 +75,7 @@ figures/            Selected figures from the paper
 
 ## Team Members
 
-Team #2622003: XIAO Kewen, [teammate], [teammate]
+Team #2622003: XIAO Kewen, Wu Jiachang, [teammate]
 
 ## Rights
 
