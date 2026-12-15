@@ -77,8 +77,6 @@ figures/            Selected figures from the paper
 
 Team #2622003: XIAO Kewen, [teammate], [teammate]
 
-My contribution: [describe the parts you did yourself, matching what you wrote in your applications]
-
 ## Rights
 
 No licence is granted. Publication rights to the paper belong to COMAP; all other content © the authors. This content may not be copied, reproduced, modified, distributed, or used for any commercial purpose without explicit written permission from the author and COMAP.
