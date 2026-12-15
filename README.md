@@ -75,7 +75,7 @@ figures/            Selected figures from the paper
 
 ## Team and my contribution
 
-Team #2622003: XIAO Kewen, [teammate], [teammate]
+Team #2622003: XIAO Kewen, Wu Jiachang, [teammate]
 
 My contribution: [describe the parts you did yourself, matching what you wrote in your applications]
 
