@@ -73,7 +73,7 @@ paper/2622003.pdf   Full competition paper, including COMAP's required AI use re
 figures/            Selected figures from the paper
 ```
 
-## Team and my contribution
+## Team Members
 
 Team #2622003: XIAO Kewen, [teammate], [teammate]
 
